@@ -1,2 +1,7 @@
 /target
 Cargo.lock
+
+# Auto-added by Nuvai session-start-governance-check
+.nuvai/reports
+.nuvai/local/
+.DS_Store

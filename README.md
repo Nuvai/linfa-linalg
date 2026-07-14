@@ -1,4 +1,9 @@
-# linfa-linalg
+# linfa-linalg — migrated
+
+> **⚠️ This repository has been migrated into [`Nuvai/nuvai-commons`](https://github.com/Nuvai/nuvai-commons).**  
+> The crate now lives at [`forked/linfa-linalg/`](https://github.com/Nuvai/nuvai-commons/tree/dev/forked/linfa-linalg) with full git history preserved.
+>
+> No further development will happen in this standalone repo.
 
 Provides pure-Rust implementations of linear algebra routines for `ndarray` without depending on external LAPACK/BLAS libraries.
 
